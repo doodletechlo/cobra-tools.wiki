@@ -11,9 +11,9 @@ de74xyk8y8kp9.cloudfront.net/version.html
 ##To check middle layer version:
 
 ```
-/api/version.html
+/api/version
 ```
 For example:
 ```
-de74xyk8y8kp9.cloudfront.net/api/version.html
+de74xyk8y8kp9.cloudfront.net/api/version
 ```
