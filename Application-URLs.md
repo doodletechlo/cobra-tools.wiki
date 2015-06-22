@@ -3,7 +3,7 @@ Main App
 
 Jenkins 
 `
-http://52.26.128.233:8080/
+http://jenkins-lb-1804395849.us-west-2.elb.amazonaws.com/
 `
 
 Apiary URL
